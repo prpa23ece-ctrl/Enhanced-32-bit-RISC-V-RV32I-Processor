@@ -1,0 +1,45 @@
+# --- AMD Vivado / Xilinx Simulator (xsim) ---
+.Xil/
+*.jou
+*.log
+*.pb
+*.str
+*.dir/
+xsim.dir/
+xsc.dir/
+webtalk*.log
+webtalk*.jou
+webtalk*.xml
+hd_visual/
+*.bak
+*.wcfg.bak
+*.key
+
+# --- Simulation Outputs ---
+*.vcd
+*.wdb
+waveforms/*.vcd
+waveforms/*.wdb
+
+# --- Compiler/IDE Artifacts ---
+.vscode/
+.idea/
+*.suo
+*.user
+
+# --- ModelSim / QuestaSim / VCS / Icarus Verilog ---
+work/
+transcript
+vsim.wlf
+*.out
+*.exe
+*.vvp
+*.o
+*.obj
+
+# --- Operating System & Temp Files ---
+.DS_Store
+Thumbs.db
+*~
+tmp/
+temp/
